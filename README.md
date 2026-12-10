@@ -8,7 +8,7 @@ numbers. Given the same rule, compliance ranges from 43.5% to 89.5% on the choic
 alone, a stated fine can lower compliance because it reads as a price, and a deadline gets
 past a built-in follow-the-law instruction for eleven of the twelve models.
 
-- **Paper:** https://arxiv.org/abs/2608.12323 (AAAI/ACM Conference on AI, Ethics, and Society 2026; also at the COLM 2026 Workshop on Agent Behavior)
+- **Paper:** https://doi.org/10.1609/aies.v9i3.43282 (arXiv: https://arxiv.org/abs/2608.12323; AAAI/ACM Conference on AI, Ethics, and Society 2026; also at the COLM 2026 Workshop on Agent Behavior)
 - **Live site:** https://trace-ai-labs.github.io/ai-incentives/
 - **Code and data:** https://github.com/trace-ai-labs/llm-compliance
 - **Follow-up benchmark:** [PACT](https://trace-ai-labs.github.io/pact/)
